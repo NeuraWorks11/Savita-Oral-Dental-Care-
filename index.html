@@ -3,16 +3,19 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Savita Oral & Dental Care - Expert Care in Dehri On Sone</title>
+    <title>Savita Oral & Dental Care - Advanced & Caring Dentistry</title>
+    
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=Roboto:wght@400;500&display=swap" rel="stylesheet">
     <style>
-        /* Base Styling for a clean, modern, responsive site */
+        /* Base Styling & Global Animations */
         body {
-            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            font-family: 'Poppins', sans-serif;
             margin: 0;
             padding: 0;
-            background-color: #f8f9fa; /* Light background */
-            color: #343a40; /* Dark text */
+            background-color: #f8f9fa; 
+            color: #343a40; 
             line-height: 1.6;
+            overflow-x: hidden; 
         }
         .header {
             background-color: #007bff; /* Primary Blue */
@@ -20,6 +23,7 @@
             padding: 20px 0;
             text-align: center;
             box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            animation: fadeInDown 1s ease-out; 
         }
         .container {
             max-width: 1000px;
@@ -29,76 +33,204 @@
         h1 {
             color: white;
             margin-top: 0;
-            font-size: 2.5em;
+            font-size: 2.8em;
+            font-weight: 700;
         }
         h2 {
+            font-family: 'Roboto', sans-serif;
             color: #007bff;
             border-bottom: 3px solid #b3e0ff;
             padding-bottom: 10px;
-            margin-top: 40px;
+            margin-top: 50px;
             text-align: center;
+            font-size: 2em;
+            font-weight: 600;
+            animation: slideInUp 1s ease-out; 
         }
         .hero {
-            background: linear-gradient(135deg, #e6f7ff, #cceeff); /* Very light blue gradient */
+            background: linear-gradient(135deg, #e6f7ff, #cceeff); 
             padding: 80px 20px;
             margin-bottom: 30px;
             border-radius: 15px;
             text-align: center;
+            animation: fadeIn 1.5s ease-out; 
+        }
+        .hero h2 {
+            color: #004c99;
+            font-size: 2.5em;
+            margin-bottom: 15px;
+            animation: pulseText 2s infinite alternate; 
+        }
+        .hero p {
+            font-size: 1.5em;
+            color: #333;
+            margin-bottom: 30px;
         }
         .cta-button {
             display: inline-block;
             background-color: #28a745; /* Green for Action/Discount */
             color: white;
-            padding: 18px 40px;
+            padding: 20px 45px;
             text-decoration: none;
             border-radius: 8px;
-            font-size: 1.4em;
+            font-size: 1.5em;
             font-weight: bold;
             margin-top: 30px;
-            transition: background-color 0.3s;
-            box-shadow: 0 6px 10px rgba(0, 0, 0, 0.25);
+            transition: background-color 0.3s ease, transform 0.2s ease;
+            box-shadow: 0 8px 15px rgba(0, 0, 0, 0.25);
+            animation: slideInRight 1.5s ease-out; 
         }
         .cta-button:hover {
             background-color: #218838;
+            transform: translateY(-3px); 
         }
         .section-box {
             background-color: white;
-            padding: 30px;
-            margin-top: 30px;
+            padding: 40px;
+            margin-top: 40px;
             border-radius: 10px;
-            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
             text-align: left;
+            animation: fadeInUp 1s ease-out; 
         }
         .service-group {
             margin-top: 25px;
-            padding: 20px;
+            padding: 25px;
             border: 1px solid #eee;
-            border-radius: 8px;
+            border-radius: 10px;
+            background-color: #fcfcfc;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .service-group:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 15px rgba(0, 0, 0, 0.1);
         }
         .service-group h3 {
-            color: #ff6600; /* Accent Color */
+            font-family: 'Roboto', sans-serif;
+            color: #ff6600; 
             margin-top: 0;
-            font-size: 1.4em;
+            font-size: 1.6em;
+            border-bottom: 1px dashed #ffd8b3;
+            padding-bottom: 10px;
+            margin-bottom: 15px;
         }
         ul {
             list-style: none;
             padding: 0;
         }
         ul li {
-            padding: 8px 0;
+            padding: 10px 0;
             border-bottom: 1px dotted #e0e0e0;
+            display: flex;
+            align-items: center;
+        }
+        ul li:last-child {
+            border-bottom: none;
+        }
+        ul li::before {
+            content: '✓'; 
+            color: #28a745;
+            font-weight: bold;
+            margin-right: 10px;
         }
         .contact-footer {
-            background-color: #343a40; /* Dark Footer */
+            background-color: #343a40; 
             color: white;
             text-align: center;
-            padding: 30px 0;
-            margin-top: 50px;
+            padding: 40px 0;
+            margin-top: 60px;
+            animation: fadeIn 2s ease-out; 
+        }
+        .contact-footer p {
+            margin: 5px 0;
         }
         .contact-footer a {
-            color: #80ccff;
-            margin: 0 15px;
+            color: #80ccff; 
             text-decoration: none;
+            transition: color 0.3s;
+        }
+        .contact-footer a:hover {
+            color: #e6f7ff;
+        }
+        /* New Styles for Functional Boxes */
+        .functional-links {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            margin-top: 20px;
+            flex-wrap: wrap; /* Allows wrapping on smaller screens */
+        }
+        .link-box {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 15px 25px;
+            border-radius: 8px;
+            font-size: 1.1em;
+            font-weight: 600;
+            text-decoration: none !important;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+            color: white !important; /* Override footer color */
+            min-width: 180px;
+        }
+        .link-box:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 6px 12px rgba(0, 0, 0, 0.3);
+        }
+        .whatsapp-box { background-color: #25D366; }
+        .call-box { background-color: #007bff; }
+        .map-box { background-color: #ff6600; }
+        .email-box { background-color: #C71610; }
+
+
+        /* Keyframe Animations (Same as before) */
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+        @keyframes fadeInDown {
+            from { opacity: 0; transform: translateY(-20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        @keyframes fadeInUp {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        @keyframes slideInRight {
+            from { opacity: 0; transform: translateX(100%); }
+            to { opacity: 1; transform: translateX(0); }
+        }
+        @keyframes pulseText {
+            0% { transform: scale(1); opacity: 1; }
+            50% { transform: scale(1.01); opacity: 0.95; }
+            100% { transform: scale(1); opacity: 1; }
+        }
+        @keyframes slideInUp {
+            from { opacity: 0; transform: translateY(30px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        /* Responsive Design (Same as before) */
+        @media (max-width: 768px) {
+            h1 { font-size: 2.2em; }
+            h2 { font-size: 1.8em; }
+            .hero h2 { font-size: 2em; }
+            .hero p { font-size: 1.2em; }
+            .cta-button { padding: 15px 30px; font-size: 1.2em; }
+            .container { padding: 10px; }
+            .section-box { padding: 20px; }
+            .service-group { padding: 15px; }
+            .functional-links { flex-direction: column; gap: 10px; }
+            .link-box { min-width: 90%; }
+        }
+        @media (max-width: 480px) {
+            h1 { font-size: 1.8em; }
+            h2 { font-size: 1.5em; }
+            .hero h2 { font-size: 1.8em; }
+            .hero p { font-size: 1em; }
+            .cta-button { padding: 12px 25px; font-size: 1em; }
+            .contact-footer a { margin: 0 8px; font-size: 0.9em; }
         }
     </style>
 </head>
@@ -112,8 +244,8 @@
     <div class="container">
         
         <section class="hero">
-            <h2 style="color: #004c99; font-size: 2em; margin-bottom: 10px;">Experience the Future of Gentle Dental Care in Dehri On Sone.</h2>
-            <p style="font-size: 1.4em; color: #333;">
+            <h2 style="color: #004c99; font-size: 2.5em; margin-bottom: 15px;">Experience the Future of Gentle Dental Care in Dehri On Sone.</h2>
+            <p style="font-size: 1.6em; color: #333;">
                 We combine personalized expertise with **advanced technology** to deliver exceptional, stress-free results.
             </p>
             
@@ -121,78 +253,96 @@
                 Book Your Appointment Online Now & Get ₹79 Off!
             </a>
             
-            <p style="margin-top: 15px; font-weight: bold; color: #004c99;">Available Monday - Sunday | 10:00 AM – 8:00 PM</p>
+            <p style="margin-top: 20px; font-weight: bold; color: #004c99; font-size: 1.1em;">Available Monday - Sunday | 10:00 AM – 8:00 PM</p>
         </section>
         
         <section class="section-box">
-            <h2>Our Commitment to Your Smile Health</h2>
-            <p>At **Savita Oral & Dental Care**, our mission goes beyond fixing teeth; it's about building lasting relationships and fostering confidence through exceptional oral health. We are deeply committed to providing **personalized care**—meaning you receive undivided attention and treatment tailored specifically to your clinical needs and comfort level.</p>
-            <p>We pride ourselves on maintaining the highest standards of hygiene and clinical precision. We utilize the latest digital imaging and treatment technologies to ensure every procedure, from a simple cleaning to complex surgery, is **painless, effective, and efficient**. Our goal is to transform the dental experience into one that is positive, relaxing, and enjoyable for every patient, every time.</p>
-            <p style="font-style: italic; font-weight: bold;">Rated 5.0 stars by our patients for our experienced care and friendly service.</p>
+            <h2>Our Commitment to Your Lasting Smile</h2>
+            <p>At **Savita Oral & Dental Care**, our mission goes beyond fixing teeth; it's about building lasting relationships and fostering confidence through exceptional oral health. We are deeply committed to providing truly **personalized care**, ensuring that every individual receives our undivided attention and a treatment plan meticulously tailored to their unique clinical needs, personal comfort levels, and financial considerations.</p>
+            <p>We pride ourselves on upholding the highest international standards of hygiene and clinical precision. Our facility is equipped with cutting-edge digital imaging and treatment technologies, enabling us to perform every procedure with **unparalleled accuracy, minimal discomfort, and maximum efficiency**. Our goal is to transform the dental experience into one that is positive, relaxing, and enjoyable for every patient, every time.</p>
+            <p style="font-style: italic; font-weight: bold; font-size: 1.1em; color: #004c99;">
+                Proudly rated 5.0 stars by our cherished patients, reflecting our experienced care and friendly service. We are also an **LGBTQ+ friendly** clinic, welcoming everyone with open arms, and proudly accept modern payment methods including Google Pay and NFC.
+            </p>
         </section>
 
         <section class="section-box">
-            <h2>Our Full Range of Comprehensive Dental Solutions</h2>
-            <p>We offer a complete suite of services under one roof, covering all aspects of family, aesthetic, and advanced dentistry:</p>
+            <h2>Your Comprehensive Partner in Dental Health: Our Full Range of Services</h2>
+            <p>We offer an extensive and integrated suite of dental services, meticulously designed to cater to all aspects of family, aesthetic, and advanced dentistry, all conveniently under one roof. Our experienced team is dedicated to safeguarding and enhancing your smile through every stage of life.</p>
 
             <div class="service-group">
-                <h3>1. General & Preventive Care</h3>
+                <h3>1. General & Preventive Care - The Foundation of Oral Health</h3>
                 <ul>
-                    <li>Routine **Check-ups** and Comprehensive Oral Examinations</li>
-                    <li>Professional **Teeth Cleaning** (Scaling and Polishing)</li>
-                    <li>**Fillings and Sealants** (Tooth-colored, aesthetic restorations)</li>
-                    <li>Full Oral Hygiene Instruction and Guidance</li>
+                    <li>Comprehensive **Check-ups** and Thorough Oral Examinations</li>
+                    <li>Professional **Teeth Cleaning** (Scaling and Polishing) for optimal gum health</li>
+                    <li>Aesthetic **Fillings and Sealants** (Invisible, tooth-colored restorations)</li>
+                    <li>Proactive Oral Hygiene Instruction and Personalized Guidance</li>
+                    <li>Fluoride Treatments to strengthen enamel</li>
                 </ul>
             </div>
 
             <div class="service-group">
-                <h3>2. Restorative & Surgical Treatments</h3>
+                <h3>2. Restorative & Surgical Excellence - Restoring Function and Beauty</h3>
                 <ul>
-                    <li>Advanced **Root Canals (RCT)** using modern techniques</li>
-                    <li>High-Quality **Dental Implants** for permanent tooth replacement</li>
+                    <li>Advanced **Root Canals (RCT)** performed with precision and comfort</li>
+                    <li>State-of-the-art **Dental Implants** for permanent tooth replacement</li>
                     <li>Custom **Dentures & Bridges** and durable **Veneers & Crowns**</li>
-                    <li>Safe and comfortable **Extractions** and minor **Oral Surgery**</li>
-                    <li>**Sedation Dentistry** options for anxious patients</li>
+                    <li>Safe and Comfortable **Extractions** and minor **Oral Surgery** procedures</li>
+                    <li>**Sedation Dentistry** options available for a completely relaxed experience</li>
                 </ul>
             </div>
 
             <div class="service-group">
-                <h3>3. Cosmetic & Aesthetic Enhancements</h3>
+                <h3>3. Cosmetic & Aesthetic Enhancements - Unlock Your Radiant Smile</h3>
                 <ul>
-                    <li>Professional **Teeth Whitening** for a brighter smile</li>
-                    <li>Aesthetic **Bonding** and **Cosmetic Procedures**</li>
-                    <li>**Veneers & Crowns** for complete smile makeovers</li>
-                    <li>**Teeth Reshaping** and contouring</li>
+                    <li>Professional In-Office **Teeth Whitening** for dazzling results</li>
+                    <li>Aesthetic **Bonding** and targeted **Cosmetic Procedures** for smile correction</li>
+                    <li>Complete Smile Makeovers with **Veneers & Crowns**</li>
+                    <li>Precision **Teeth Reshaping** and contouring</li>
+                    <li>Digital Smile Design to visualize your new look</li>
                 </ul>
             </div>
 
             <div class="service-group">
-                <h3>4. Specialty Care</h3>
+                <h3>4. Specialty & Emergency Care - Expert Help When You Need It Most</h3>
                 <ul>
-                    <li>Gentle **Paediatrics** (Pediatric care) for children's dental health</li>
-                    <li>Rapid **Emergency Services** (Call our primary number immediately)</li>
-                    <li>Advanced **Laser Dentistry** applications</li>
+                    <li>Gentle **Paediatrics** (Pediatric care) specifically designed for children's dental health</li>
+                    <li>Rapid Response **Emergency Services** (Call our primary number immediately for urgent care)</li>
+                    <li>Advanced **Laser Dentistry** applications for precise and minimally invasive treatments</li>
                 </ul>
             </div>
             
-            <p style="text-align: center; margin-top: 30px; font-size: 1.1em; color: #004c99;">
-                **Ready to schedule?** Use our quick online form to book your visit instantly!
+            <p style="text-align: center; margin-top: 40px; font-size: 1.3em; color: #004c99; font-weight: bold;">
+                **Ready to experience the Savita difference?** Use our quick and secure online form to book your visit instantly!
             </p>
         </section>
 
     </div>
 
     <footer class="contact-footer">
-        <p style="font-weight: bold; font-size: 1.1em;">Contact Savita Oral & Dental Care</p>
-        <p>Gandhi Nagar, Near Urvashi Hotel, Dehri-on-sone, Bihar 821307</p>
-        <p>
-            <a href="tel:+918340244431">Call: 083402 44431</a> | 
-            <a href="https://wa.me/918340244431" target="_blank">Chat on WhatsApp</a> | 
-            <a href="mailto:savitaoraldentalcare@gmail.com">Email Us</a> |
-            <a href="https://maps.app.goo.gl/yC7H7YkK3gXhD7Xh8" target="_blank">View on Map</a>
-        </p>
-        <p style="font-size: 0.9em; margin-top: 10px;">&copy; 2025 Savita Oral & Dental Care. All rights reserved.</p>
+        <p style="font-weight: bold; font-size: 1.2em; margin-bottom: 20px;">Connect with Savita Oral & Dental Care</p>
+        
+        <div class="functional-links">
+            <a href="https://wa.me/918340244431" target="_blank" class="link-box whatsapp-box">
+                WhatsApp Chat
+            </a>
+            
+            <a href="tel:+918340244431" class="link-box call-box">
+                Call Now
+            </a>
+
+            <a href="https://maps.app.goo.gl/yC7H7YkK3gXhD7Xh8" target="_blank" class="link-box map-box">
+                Get Directions
+            </a>
+
+            <a href="mailto:savitaoraldentalcare@gmail.com" class="link-box email-box">
+                Email Us
+            </a>
+        </div>
+
+        <p style="margin-top: 30px;">Gandhi Nagar, Near Urvashi Hotel, Dehri-on-sone, Bihar 821307</p>
+        <p style="font-size: 0.9em;">Open 10:00 AM – 8:00 PM</p>
+        <p style="font-size: 0.8em; margin-top: 15px;">© 2025 Savita Oral & Dental Care. All rights reserved.</p>
     </footer>
 
 </body>
-  </html>
+                    </html>
